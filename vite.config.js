@@ -8,4 +8,9 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  css: {
+    lightningcss: {
+      errorRecovery: true
+    }
+  },
 })
