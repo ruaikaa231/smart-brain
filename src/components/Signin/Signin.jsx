@@ -20,7 +20,7 @@ class Signin extends React.Component {
     }
 
     onSubmitSignIn = () => {
-        fetch('https://smart-brain-api-pd6o.onrender.com', {
+        fetch('https://smart-brain-api-pd6o.onrender.com/signin', {
             method: 'post',
             headers: {'Content-type': 'application/json'},
             body: JSON.stringify({

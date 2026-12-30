@@ -117,7 +117,7 @@ class App extends Component {
       const result = await this.detector(imageUrl);
       // console.log(result);
       if (result) {
-        fetch('https://smart-brain-api-pd6o.onrender.com', {
+        fetch('https://smart-brain-api-pd6o.onrender.com/image', {
             method: 'put',
             headers: {'Content-type': 'application/json'},
             body: JSON.stringify({
