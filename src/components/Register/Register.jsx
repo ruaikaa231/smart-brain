@@ -24,7 +24,7 @@ class Register extends React.Component {
     }
 
     onSubmitSignIn = () => {
-        fetch('http://localhost:3000/register', {
+        fetch('https://smart-brain-api-pd6o.onrender.com', {
             method: 'post',
             headers: {'Content-type': 'application/json'},
             body: JSON.stringify({
